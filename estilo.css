@@ -1,0 +1,30 @@
+body {
+  background-color: #f9f9f9;
+}
+
+h1 {
+  color: #d62828;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.856);
+  color: #d62828;
+}
+.navbar, footer {
+  background-color: #d62828 !important; /* vermelho pizza */
+}
+
+footer p {
+  margin: 0;
+  font-weight: 500;
+}
